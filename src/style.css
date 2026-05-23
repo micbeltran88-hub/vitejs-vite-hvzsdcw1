@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #0b1220, #05070f);
+  color: #e5e7eb;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.card {
+  width: 420px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
+
+/* TITULOS */
+h1 {
+  font-size: 26px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #d4af37, #f5e6a3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h2, h3 {
+  color: #cbd5e1;
+  margin: 10px 0;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(0,0,0,0.3);
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border: 1px solid #d4af37;
+  box-shadow: 0 0 10px rgba(212,175,55,0.3);
+}
+
+/* BOTONES PREMIUM */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: #0b1220;
+  background: linear-gradient(90deg, #d4af37, #f5e6a3);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(212,175,55,0.2);
+}
+
+/* DASHBOARD */
+.dashboard {
+  text-align: center;
+}
+
+/* TARJETAS */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.cardBox {
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* SALDO */
+#balance {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f5e6a3;
+}
+
+/* HISTORIAL */
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+li {
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.04);
+  border-left: 3px solid #d4af37;
+  font-size: 13px;
+}
+
+/* BOTON SALIR */
+.logout {
+  background: linear-gradient(90deg, #991b1b, #ef4444);
+  color: white;
+}
+}

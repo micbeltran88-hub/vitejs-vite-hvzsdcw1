@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>AM Financiera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h1>🏦 AM Financiera</h1>
+
+    <div id="auth">
+
+      <h3>Registro</h3>
+      <input id="newUser" placeholder="Usuario" />
+      <input id="newPass" type="password" placeholder="Contraseña" />
+      <button onclick="register()">Registrar</button>
+
+      <hr>
+
+      <h3>Login</h3>
+      <input id="loginUser" placeholder="Usuario" />
+      <input id="loginPass" type="password" placeholder="Contraseña" />
+      <button onclick="login()">Entrar</button>
+
+    </div>
+
+    <div id="app" style="display:none;">
+      <h2>Bienvenido 👋</h2>
+      <button onclick="logout()">Salir</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+<h2>🏦 Panel Financiero</h2>
+
+<p>👤 Usuario: <span id="userDisplay"></span></p>
+
+<h3>💳 Saldo virtual</h3>
+<p id="balance">0</p>
+
+<hr>
+
+<h3>💰 Solicitar crédito</h3>
+
+<input id="loanAmount" type="number" placeholder="100.000 - 300.000" />
+<button onclick="requestLoan()">Solicitar crédito</button>
+
+<div id="loanResult"></div>
+
+<hr>
+
+<h3>📊 Créditos</h3>
+<ul id="history"></ul>
+
+<button onclick="logout()">Salir</button>
+<div class="kyc">
+
+<h2>🪪 Verificación de identidad</h2>
+
+<p>📄 Cédula</p>
+<input type="file" id="cedula" accept="image/*">
+
+<p>🤳 Selfie</p>
+<video id="video" autoplay></video>
+<button onclick="startCamera()">Activar cámara</button>
+<button onclick="takePhoto()">Tomar foto</button>
+
+<p>🎥 Video verificación</p>
+<button onclick="startVideo()">Iniciar video</button>
+<video id="videoRecord" autoplay></video>
+
+<h2>💳 Método de pago</h2>
+
+<select id="metodoPago">
+  <option>Bancolombia</option>
+  <option>Nequi</option>
+  <option>Llave Bre-B</option>
+</select>
+
+<button onclick="finalizar()">Finalizar verificación</button>
+
+<p id="status"></p>
+
+</div>
+
+<canvas id="canvas" style="display:none;"></canvas>
